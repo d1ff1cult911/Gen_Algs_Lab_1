@@ -1,0 +1,3 @@
+numpy
+matplotlib
+scipy   # необязательно: только для критерия Манна–Уитни в summary.csv
