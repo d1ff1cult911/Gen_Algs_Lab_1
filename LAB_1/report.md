@@ -100,4 +100,4 @@ init: N особей ~ U(D); оценка f
 ## 9. Воспроизведение
 `python run_experiments.py --runs 30 --evals 100000 --seed0 0` — полностью воспроизводит `results/*`. Параметры и seed в `results/config.json`.
 
-## 10. Ссылка на github: https://github.com/d1ff1cult911/Gen_Algs_Lab_1/blob/master/LAB_1/report.md
+## 10. Ссылка на github: https://github.com/d1ff1cult911/Gen_Algs_Lab_1/blob/master/LAB_1
