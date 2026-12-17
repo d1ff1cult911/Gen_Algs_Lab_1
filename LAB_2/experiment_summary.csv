@@ -1,0 +1,7 @@
+﻿algorithm,constraint_method,crossover_method,runs,successful_runs,success_rate,average_value,std_value,best_value
+GA,repair,one_point,30,30,100.0,1191,0.0,1191
+GA,repair,uniform,30,30,100.0,1191,0.0,1191
+GA,penalty,one_point,30,30,100.0,1190.5,2.5132979661525745,1191
+GA,penalty,uniform,30,30,100.0,1191,0.0,1191
+Random search,repair,none,30,30,100.0,1175.7333333333333,7.505257416563998,1191
+Greedy,direct constraints,none,1,1,100.0,1171,0,1171
